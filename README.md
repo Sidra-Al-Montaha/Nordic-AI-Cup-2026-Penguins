@@ -1,3 +1,10 @@
+# Nordic-AI-Cup-2026-Penguins
+
+This is the code repository of the Penguins (or Penguins-DK) team for the Nordic AI Cup competition of 2026. The text below is from the original repository of the competition.
+
+
+
+
 # Nordic AI Cup 2026
 
 Welcome to the **Nordic AI Cup**, hosted by [Ambolt AI](https://ambolt.io/). Previously held as the Danish national competition, the event now spans the whole of the Nordics, with a partner organization in each participating country.  
