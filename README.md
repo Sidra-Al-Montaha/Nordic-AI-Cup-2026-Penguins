@@ -1,0 +1,1 @@
+# Nordic-AI-Cup-2026-Penguins
